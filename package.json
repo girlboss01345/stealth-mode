@@ -1,0 +1,11 @@
+{
+  "name": "stealth-mode",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Valenced stealth-mode plugin – hides Valenced UI while keeping plugins active",
+  "author": "girlboss01345",
+  "license": "MIT",
+  "scripts": {
+    "build": "echo \"Use the official Valenced plugin template or CLI to build plugins/stealth-mode into a ZIP\""
+  }
+}
